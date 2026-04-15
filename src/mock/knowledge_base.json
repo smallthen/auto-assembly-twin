@@ -1,0 +1,66 @@
+{
+  "fault_codes": [
+    {
+      "code": "E101",
+      "device": "拧紧枪",
+      "fault_name": "扭矩超限",
+      "description": "拧紧扭矩超过设定上限，可能导致螺栓断裂或过紧。",
+      "solution": "1. 检查螺栓规格是否匹配；2. 检查工件表面是否有异物；3. 重新校准拧紧枪控制参数。",
+      "history_cases": "2023-12-05: 某车门铰链拧紧站，因垫片叠放错误导致扭矩瞬间超限。",
+      "doc_link": "https://example.com/manuals/tightening-gun-E101.pdf",
+      "severity": "Critical"
+    },
+    {
+      "code": "E202",
+      "device": "视觉相机",
+      "fault_name": "特征识别失败",
+      "description": "由于光照或遮挡，相机无法准确识别产品特征码或缺陷。",
+      "solution": "1. 清理相机镜头灰尘；2. 检查光源亮度是否衰减；3. 确认工件位置是否在视野范围内。",
+      "history_cases": "2024-01-12: 因车身反光点干扰，导致后备箱标识识别失败。",
+      "doc_link": "https://example.com/manuals/vision-system-V2.pdf",
+      "severity": "Major"
+    },
+    {
+      "code": "E303",
+      "device": "扫码枪",
+      "fault_name": "条码读取超时",
+      "description": "由于条码污损或扫码距离不当，系统无法在规定时间内读取数据。",
+      "solution": "1. 手工擦拭条码表面；2. 调整扫码器焦距和角度；3. 若条码损坏，需人工补录。",
+      "history_cases": "2024-02-20: 进气格栅零件条码沾染油污导致漏读。",
+      "doc_link": "https://example.com/manuals/scanner-manual.pdf",
+      "severity": "Minor"
+    }
+  ],
+  "environment": {
+    "temperature": "24.5°C",
+    "humidity": "45%",
+    "noise": "68dB",
+    "safety_status": "Secure",
+    "energy_consumption": {
+      "today_total": "1240 kWh",
+      "green_energy_ratio": "35%",
+      "carbon_emission": "0.85t"
+    }
+  },
+  "manual": "汽车总装检测线标准作业手册(V2.0)：本手册包含全线5个主要工站的设备维护规范。拧紧枪需每1000次工作后进行扭矩校验；视觉相机镜头需每日清洁；传送带需每周加注润滑油。",
+  "factory_info": {
+    "name": "未来汽车数字孪生总装一号线",
+    "stations": [
+      {
+        "id": "ST-01",
+        "name": "VIN 扫码站",
+        "description": "负责整车身份识别与绑定"
+      },
+      {
+        "id": "ST-02",
+        "name": "底盘拧紧站",
+        "description": "高精度力矩拧紧关键螺栓"
+      },
+      {
+        "id": "ST-03",
+        "name": "视觉检测站",
+        "description": "多相机阵列外观缺陷扫描"
+      }
+    ]
+  }
+}

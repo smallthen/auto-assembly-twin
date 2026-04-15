@@ -1,0 +1,68 @@
+// 全局暗色工业风主题
+:root {
+  --el-bg-color: #0b1a3d;
+  --el-text-color-primary: #ffffff;
+  --el-border-color-lighter: rgba(0, 150, 255, 0.2);
+  --el-fill-color-blank: rgba(15, 32, 70, 0.8);
+}
+
+.el-card {
+  --el-card-bg-color: rgba(15, 32, 70, 0.8);
+  --el-card-border-color: rgba(0, 150, 255, 0.2);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  color: #fff !important;
+
+  .el-card__header {
+    border-bottom: 1px solid rgba(0, 150, 255, 0.2);
+    font-weight: bold;
+    color: #00d2ff;
+    padding: 12px 20px;
+  }
+}
+
+.el-input {
+  --el-input-bg-color: rgba(0, 0, 0, 0.3);
+  --el-input-border-color: rgba(0, 150, 255, 0.3);
+  --el-input-text-color: #fff;
+}
+
+.el-dialog {
+  --el-dialog-bg-color: #0f2046;
+  --el-text-color-regular: #e0e0e0;
+  border: 1px solid rgba(0, 210, 255, 0.3);
+}
+
+.el-descriptions {
+  --el-descriptions-table-border: 1px solid rgba(0, 150, 255, 0.1);
+  --el-descriptions-item-label-color: #8ab4f8;
+  --el-descriptions-bg-color: transparent;
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 210, 255, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 210, 255, 0.5);
+}
+
+.local-agent-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  background: rgba(82, 196, 26, 0.1);
+  border: 1px solid #52c41a;
+  color: #52c41a;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
